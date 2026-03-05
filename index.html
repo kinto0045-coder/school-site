@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>مدرسة الشهيدين</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="logo.png" class="logo">
+
+<h1>مدرسة الشهيدين</h1>
+
+<button class="devBtn" onclick="devLogin()">دخول المطور</button>
+
+</header>
+
+
+<nav>
+
+<button onclick="showPage('home')">الرئيسية</button>
+
+<button onclick="showPage('gallery')">الصور</button>
+
+<button onclick="showPage('videos')">الفيديو</button>
+
+<button onclick="showPage('about')">المدرسة</button>
+
+<button onclick="showPage('contact')">اتصل بنا</button>
+
+<button onclick="showPage('dev')">المطور</button>
+
+</nav>
+
+
+
+<section id="home" class="page">
+
+<h2>مرحبا بكم</h2>
+
+<p>
+
+موقع مدرسة الشهيدين لعرض الأنشطة والاحتفالات المدرسية.
+
+</p>
+
+</section>
+
+
+
+<section id="gallery" class="page">
+
+<h2>معرض الصور</h2>
+
+<div id="uploadPanel" style="display:none">
+
+<input type="file" id="imageInput" accept="image/*">
+
+<button onclick="addImage()">رفع صورة</button>
+
+</div>
+
+<div id="imageList" class="gallery"></div>
+
+</section>
+
+
+
+<section id="videos" class="page">
+
+<h2>معرض الفيديو</h2>
+
+<div id="uploadPanel2" style="display:none">
+
+<input type="file" id="videoInput" accept="video/*">
+
+<button onclick="addVideo()">رفع فيديو</button>
+
+</div>
+
+<div id="videoList"></div>
+
+</section>
+
+
+
+<section id="about" class="page about">
+
+<h2>نبذة عن المدرسة</h2>
+
+<div class="about-card">
+<h3>1. نبذة عن المدرسة</h3>
+<p>
+تُعد مدرسة الشهيدين صرحًا تعليميًا شامخًا، تأسست تخليدًا لذكرى شهيدين بطلين
+سقطا في حرب الجنوب، وهما أخوا مؤسس المدرسة.
+</p>
+</div>
+
+<div class="about-card">
+<h3>2. الرؤية المستقبلية</h3>
+<ul>
+<li>توفير بيئة تعليمية محفزة تعتمد على التكنولوجيا الحديثة.</li>
+<li>تنمية شاملة للطلاب أكاديميًا وأخلاقيًا.</li>
+<li>تأهيل كوادر تعليمية متميزة.</li>
+<li>تعزيز الشراكة مع المجتمع المحلي.</li>
+</ul>
+</div>
+
+<div class="about-card">
+<h3> الضوابط واللوائح</h3>
+
+<h4>السلوك والانضباط</h4>
+<ul>
+<li>الالتزام بالحضور اليومي</li>
+<li>الالتزام بالزي المدرسي</li>
+<li>احترام المعلمين والزملاء</li>
+<li>المحافظة على ممتلكات المدرسة</li>
+</ul>
+
+<h4>العملية التعليمية</h4>
+<ul>
+<li>الالتزام بالمنهج الدراسي</li>
+<li>الامتحانات وفق لوائح الوزارة</li>
+<li>إنجاز الواجبات المدرسية</li>
+</ul>
+
+<h4>الهيئة التعليمية</h4>
+<ul>
+<li>الالتزام بالدوام</li>
+<li>التطوير المهني المستمر</li>
+<li>التعامل العادل مع الطلاب</li>
+</ul>
+
+</div>
+
+</section>
+
+
+
+<section id="contact" class="page">
+
+<h2>اتصل بنا</h2>
+
+<p>الهاتف : 000000000</p>
+
+<p>العنوان : السودان</p>
+
+</section>
+
+
+<section id="dev" class="page">
+
+<div class="glass-card">
+
+<h2>المطور</h2>
+
+<p>تم تطوير الموقع بواسطة</p>
+
+<h3>kinto0045@</h3>
+
+<p>kinto0045@gmail.com</p>
+
+</div>
+
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>

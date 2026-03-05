@@ -1,0 +1,181 @@
+body{
+
+margin:0;
+font-family:Arial;
+background:#f2f2f2;
+text-align:center;
+
+}
+
+header{
+
+background:#7ed957;
+color:white;
+padding:15px;
+
+}
+
+.logo{
+
+width:80px;
+height:80px;
+border-radius:50%;
+object-fit:cover;
+display:block;
+margin:auto;
+border:3px solid white;
+
+}
+}
+
+.devBtn{
+
+margin-top:10px;
+background:black;
+color:white;
+border:none;
+padding:8px;
+border-radius:6px;
+
+}
+
+nav{
+
+display:flex;
+flex-wrap:wrap;
+background:#222;
+
+}
+
+nav button{
+
+flex:1;
+border:none;
+padding:12px;
+background:#222;
+color:white;
+font-size:14px;
+
+}
+
+nav button:hover{
+
+background:#7ed957;
+
+}
+
+.page{
+
+display:none;
+padding:15px;
+
+}
+
+.gallery{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin-top:10px;
+
+}
+
+.gallery img{
+
+width:100%;
+border-radius:10px;
+
+}
+
+video{
+
+width:100%;
+margin-top:10px;
+border-radius:10px;
+
+}
+
+button{
+
+background:#7ed957;
+border:none;
+padding:10px;
+border-radius:6px;
+
+}
+
+input{
+
+margin-top:10px;
+
+}
+/* بطاقة المطور الزجاجية */
+
+.glass-card{
+
+width:320px;
+margin:auto;
+padding:30px;
+
+border-radius:20px;
+
+background:linear-gradient(
+45deg,
+#ff6b6b,
+#6bc5ff,
+#9bff6b,
+#ff6be3
+);
+
+background-size:300% 300%;
+
+animation:gradientMove 6s infinite alternate;
+
+backdrop-filter:blur(10px);
+
+color:white;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+}
+
+
+@keyframes gradientMove{
+
+0%{
+background-position:0% 50%;
+}
+
+100%{
+background-position:100% 50%;
+}
+
+}
+
+/* about */
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:right;
+}
+
+.about-card{
+background:white;
+padding:20px;
+margin:20px 0;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.about-card h3{
+color:#333;
+}
+
+.about-card ul{
+padding-right:20px;
+}
+
+.about-card li{
+margin:8px 0;
+}
