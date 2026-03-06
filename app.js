@@ -160,3 +160,28 @@ document.getElementById("videoList").appendChild(video)
 }
 
 loadMedia()
+function toggleTheme(){
+
+document.body.classList.toggle("dark");
+
+}
+
+window.addEventListener("scroll",function(){
+
+let elements=document.querySelectorAll(".reveal");
+
+elements.forEach(function(el){
+
+let position=el.getBoundingClientRect().top;
+let screen=window.innerHeight;
+
+if(position < screen-100){
+
+el.classList.add("active");
+
+}
+
+});
+
+});
+
